@@ -1,0 +1,405 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&family=Righteous&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0C0755;
+    object-fit: cover;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5% 1%;
+    position: fixed;
+    width: 100%;
+    background-color: rgb(20, 20, 15, 0.5);
+}
+
+.header a{
+    text-decoration: none;
+    color: white;
+    margin: 0 2vw;
+}
+
+/* Navigation Bar */
+
+#logo {
+    margin: 0 20px;
+    width: 3vw;
+}
+
+.navbar {
+    position: absolute;
+    display: flex;
+    right: 20px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li a{
+    font-family: "Cairo Play", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0;
+}
+
+.menu li a:hover{
+    border-bottom: 3px solid cadetblue;
+}
+
+.menu li a.active{
+    border-bottom: 3px solid cadetblue;
+}
+
+.background {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+    background-image: url('../Asset/Background-1.jpg');
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.dropdown{
+	display: none;
+	color: white;
+	font-size: 14pt;	
+    padding-right: 2vw;				
+}
+
+.Info-about {
+    display: grid;
+    grid-template-rows: 90% ;
+    width: 100vw;
+    height: 100vh;
+    flex-flow: column;
+    color: white;
+    background-image: linear-gradient(to right, #0C0755, transparent);
+}
+
+.short-desc{
+    margin-left: 8vw;
+    display: flex;
+    width: 30%;
+    padding-top: 22vh;
+    align-items: center;
+    font-weight: 900;
+    font-family: "Righteous", sans-serif;
+    font-style: normal;
+}
+
+.short-desc h1{
+    font-size: 5vw;
+}
+
+.downward{
+    display: flex;
+    justify-content: center;
+    height: max-content;
+}
+
+#downward-button{
+    background: transparent;
+    color: transparent;
+    height: max-content;
+    padding: 1.5% 0;
+    border: transparent;
+}
+
+.about{
+    background-image: url('../Asset/Home/Background-aboutus.jpeg');
+    background-position: 50% 56%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    font-family: "Righteous", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: aliceblue;
+}
+
+.about .about-us{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    height: 100%;
+    background-image:  radial-gradient(black 10%, transparent);
+}
+
+.about .line{
+    width: 10%;
+    height: 5px;
+    background-color: blanchedalmond;
+}
+
+.about h1{
+    /* color: black; */
+    font-size: 60px;
+}
+
+.about p{
+    margin-top: 40px;
+    /* color: black; */
+    font-size: 25px;
+    width: 60%;
+    text-align: center;
+}
+
+.gameplay-background{
+    background-image: url("../Asset/Home/Background-2.webp");
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 200vh;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.gameplay{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(20, 20, 20, 0.6);
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    gap: 50px;
+    font-family: "Righteous", sans-serif;
+    font-style: normal;
+}
+
+.gameplay h3{
+    font-size: 5vw;
+}
+
+.gameplay-inside{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 50%;
+    gap: 20px;
+}
+
+.control , .mode{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10vh 0;
+    height: auto;
+    width: 30%;
+    font-size: xx-large;
+    background-color: rgb(20, 20, 20, 0.6);
+    transition:  0.5s all ease-in-out;
+}
+
+.control:hover,.mode:hover{
+    display: grid;
+    background-color: rgb(20, 20, 20, 0.6);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.control h2 , .mode h2{
+    text-align: center;
+    width: 100%;
+    margin: 0;
+}
+
+.gameplay-dropdown{
+    height: 0;
+    overflow: hidden;
+    transition: all 0.5s ease-in-out;
+}
+
+.control:hover .gameplay-dropdown,
+.mode:hover .gameplay-dropdown{
+    height: 100%;
+}
+
+/* Footer */
+
+.footer{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Cairo Play", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0;
+    background-color: rgb(20, 20, 15, 0.9);
+}
+
+#footer-title{
+    font-size: 60px;
+    color: white;
+    margin: 20px 0;
+}
+
+.footer-menu{
+    display: flex;
+    list-style: none;
+    column-gap: 20px;
+    /* color: aliceblue; */
+}
+
+.footer-menu li a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.footer-menu li a.active{
+    text-decoration-line: underline;
+}
+
+.sosialmedia-icon{
+    padding: 20px;
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+}
+
+.sosialmedia-icon img{
+    width: 50px;
+    height: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    .body{
+        padding: 0;
+    }   
+
+    #logo {
+        width: 6vw;
+    }
+    
+    .header{
+        align-items: center;
+        height: 12vh;
+        margin: 0;
+        background-color: none;
+        padding: 30px 0; 
+        transition: 0.5s ease-out;
+        border-bottom: 1px solid white;
+    }
+
+    .menu{
+        display: flex;
+        flex-flow: column;
+        position: fixed;
+        justify-content: center;
+        align-items: center;
+        width: 101vw;
+        top: 12vh;
+        height: 88vh;
+        background-color: rgb(20, 20, 15, 0.9);
+        margin: 0;
+        right: -1000px;
+        transition: 0.5s ease-out;
+        padding-bottom: 12vh;
+        /* z-index: 20; */
+    }
+
+    .menu.active{
+        right: 0px;
+    }
+
+    .menu.active li a{
+        margin: 1vh 1vw;
+        display: inline-block;
+        font-size: 3vh;
+    }
+
+    .menu.active li a:hover{
+        border-bottom: 3px solid cadetblue;
+    }
+    
+    .menu.active li a.active{
+        border-bottom: 3px solid cadetblue;
+    }
+
+    .dropdown{
+        display: block;
+        color: white;
+        font-size: 25pt;	
+    }
+
+    .about h1{
+        font-size: 10vh;
+        color: aliceblue;
+    }
+    .about p{
+        font-size: 2.5vh;
+        color: aliceblue;
+    }
+
+    .footer {
+        display: flex;
+        /* flex-direction: column; */
+        align-items: center;
+        justify-content: center;
+        /* flex-flow: row; */
+    }
+
+    .footer-bottom{
+        display: flex;
+        flex-flow: row;
+        align-items: center;
+        margin-bottom: 20px;
+        column-gap: 30px;
+    }
+
+    .footer-menu li a{
+        color: aliceblue;
+        text-decoration: none;
+        font-size: 15px;
+        align-items: center;
+    }
+
+    .sosialmedia-icon{
+        display: flex;
+        margin: 0;
+        /* padding: 0 0 0 150px; */
+        align-content: center;
+        justify-content: center;
+        /* background-color: red; */
+        height: max-content;
+        column-gap: 30px;
+    }
+
+    .sosialmedia-icon a{
+        height: 20px;
+    }
+
+    .sosialmedia-icon img{
+        width: 20px;
+        height: 20px;
+        /* align-self: center; */
+    }
+}

@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&family=Righteous&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0C0755;
+    object-fit: cover;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5% 1%;
+    position: fixed;
+    width: 100%;
+    background-color: rgb(20, 20, 15, 0.5);
+}
+
+.header a{
+    text-decoration: none;
+    color: white;
+    margin: 0 2vw;
+}
+
+/* Navigation Bar */
+
+#logo {
+    margin: 0 20px;
+    width: 3vw;
+}
+
+.navbar {
+    position: absolute;
+    display: flex;
+    right: 20px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li a{
+    font-family: "Cairo Play", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0;
+    font-size: 1.5vw;
+}
+
+.menu li a:hover{
+    border-bottom: 3px solid cadetblue;
+}
+
+.menu li a.active{
+    border-bottom: 3px solid cadetblue;
+}
+
+/* Subscription Form */
+
+.subs-page{
+    display: flex;
+    height: 100vh;
+    background-image: linear-gradient(to left, black 70%, transparent);
+}
+
+.subs-form{
+    display: flex;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.subs-img{
+    background-image: url('../Asset/Subs-Image.jpg');
+    background-position: right bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    border-radius: 10px;
+}
+
+.subs-input{
+    display: grid;
+    row-gap: 10px;
+    font-family: "Righteous", sans-serif;
+    font-style: normal;
+    height: max-content;
+    margin-right: 10vw;
+    /* z-index: 1; */
+    right: 0;
+    max-width: 100%;
+}
+
+.name{
+    display: flex;
+    flex-flow: row;
+    width: 100%;
+}
+
+#firstname,#lastname{
+    width: 100%;
+}
+
+.subs-input input{
+    background-color: transparent;
+    border: 2px solid red;
+    padding: 1vh;
+    border-radius: 10px;
+    margin: 5px 10px;
+    max-width: 100%;
+}
+
+::placeholder{
+    color: aliceblue;
+}
+
+input[type=text], input[type=email], input[type=date]{
+    font-family: "Righteous", sans-serif;
+    font-style: normal;
+    color-scheme: dark;
+}
+
+.subs-input button{
+    background: red;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: aliceblue;
+    font-weight: 600;
+    margin: 5px 10px;
+}
+
+.subs-input button:hover{
+    background: white;
+    color: red;
+}
+
+/* Footer */
+
+.footer{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Cairo Play", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0;
+    background-color: rgb(20, 20, 15, 0.9);
+    height: 100%;
+}
+
+#footer-title{
+    font-size: 50px;
+    color: white;
+    margin: 20px 0 0 0;
+}
+
+.footer-menu{
+    display: flex;
+    list-style: none;
+    column-gap: 20px;
+}
+
+.footer-menu li a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.footer-menu li a.active{
+    text-decoration-line: underline;
+}
+
+.sosialmedia-icon{
+    padding: 20px;
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+}
+
+.sosialmedia-icon img{
+    width: 50px;
+    height: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    .body{
+        padding: 0;
+    }   
+
+    #logo {
+        width: 6vw;
+    }
+    
+    .header{
+        align-items: center;
+        height: 12vh;
+        margin: 0;
+        background-color: none;
+        padding: 30px 0; 
+        transition: 0.5s ease-out;
+        border-bottom: 1px solid white;
+    }
+
+    .menu{
+        display: flex;
+        flex-flow: column;
+        position: fixed;
+        justify-content: center;
+        align-items: center;
+        width: 101vw;
+        top: 12vh;
+        height: 88vh;
+        background-color: rgb(20, 20, 15, 0.9);
+        margin: 0;
+        right: -1000px;
+        transition: 0.5s ease-out;
+        padding-bottom: 12vh;
+    }
+    
+    .menu.active{
+        right: 0px;
+        /* z-index: 99; */
+    }
+
+    .menu.active li a{
+        margin: 1vh 1vw;
+        display: inline-block;
+        font-size: 3vh;
+    }
+
+    .menu.active li a:hover{
+        border-bottom: 3px solid cadetblue;
+    }
+    
+    .menu.active li a.active{
+        border-bottom: 3px solid cadetblue;
+    }
+
+    .dropdown{
+        display: block;
+        color: white;
+        font-size: 25pt;	
+    }
+
+    .subs-page{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100vw;
+        top: 12vh;
+        background-image: url('../Asset/Subs-Image.jpg');
+        background-position: right bottom;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    
+    .subs-form{
+        top: 12vh;
+        display: grid;
+        width: 40%;
+        height: 65%;
+        grid-template-columns: auto;
+        /* grid-template-rows: 30% max-content; */
+        align-items: center;
+        background-image: none;
+        gap: 0;
+        font-size: 20px;
+        background-color: black;
+    }
+
+    /* .subs-img{
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+        /* z-index: 0;
+    } */
+
+    .subs-input{
+        margin: 0;
+        padding: 20px 0;
+        gap: 0;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .subs-input input{
+        height: 6vh;
+        font-size: 15px;
+    }
+
+    .gender,.TnC{
+        display: flex;
+        align-items: center;
+    }
+
+    .footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-bottom{
+        display: flex;
+        flex-flow: row;
+        align-items: center;
+        margin-bottom: 20px;
+        column-gap: 30px;
+    }
+
+    .footer-menu li a{
+        color: aliceblue;
+        text-decoration: none;
+        font-size: 15px;
+        align-items: center;
+    }
+
+    .sosialmedia-icon{
+        display: flex;
+        margin: 0;
+        /* padding: 0 0 0 150px; */
+        align-content: center;
+        justify-content: center;
+        /* background-color: red; */
+        height: max-content;
+        column-gap: 30px;
+    }
+
+    .sosialmedia-icon a{
+        height: 20px;
+    }
+
+    .sosialmedia-icon img{
+        width: 20px;
+        height: 20px;
+    }
+}

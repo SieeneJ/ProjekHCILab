@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/subs.css">
+    <title>Subscription</title>
+</head>
+<body>
+    <div class="header">
+        <img src="Asset/Logo.png" alt="Asphatl Logo" id="logo">
+        <div class="navbar">
+            <div class="menu">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a class="active" id="subs" href="Subs.html">Subscription</a></li>
+            </div>
+            <div class="dropdown">&#9776;</div>
+        </div>
+    </div>
+    <div class="subs-page">
+        <form class="subs-form">
+            <div class="subs-img"></div>
+            <div class="subs-input">
+                <div class="name">
+                    <input type="text" placeholder="first name" id="firstname">
+                    <input type="text" placeholder="last name" id="lastname">
+                </div>
+                <input type="email" placeholder="email" id="email">
+                <input type="date" placeholder="" id="date">
+                <div class="gender">
+                    <input type="radio" name="gender" id="male"> 
+                    <label for="male">male</label>
+                    <input type="radio" name="gender" id="female">
+                    <label for="female">female</label>
+                </div>
+                <div class="TnC">
+                    <input type="checkbox" name="termscondi" id="TnC">
+                    <label for="termscondi">Agree to terms and conditions</label>
+                </div>
+                <button type="submit" onclick="validateData()">Subscribe</button>
+            </div>
+        </form>
+    </div>
+    <div class="footer">
+        <p id="footer-title">Asphatl 9</p>
+        <div class="footer-bottom">
+            <div class="footer-menu">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a class="active" id="subs" href="Subs.html">Subscription</a></li>
+            </div>
+            <div class="sosialmedia-icon">
+                <a href="">
+                    <img src="Asset/Footer/Facebook-icon.png" alt="">
+                </a>
+                <a href="">
+                    <img src="Asset/Footer/Instagram-icon.png" alt="">
+                </a>
+                <a href="">
+                    <img src="Asset/Footer/Twitter-icon.png" alt="">
+                </a>
+                <a href="">
+                    <img src="Asset/Footer/Whatsapp-icon.png" alt="">
+                </a>
+                <a href="">
+                    <img src="Asset/Footer/Youtube-icon.png" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+    <script src="JS/home.js"></script>
+</body>
+</html>

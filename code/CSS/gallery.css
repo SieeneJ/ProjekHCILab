@@ -1,0 +1,566 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&family=Righteous&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0C0755;
+    object-fit: cover;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5% 1%;
+    position: fixed;
+    width: 100%;
+    background-color: rgb(20, 20, 15, 0.5);
+}
+
+.header a{
+    text-decoration: none;
+    color: white;
+    margin: 0 2vw;
+}
+
+/* Navigation Bar */
+
+#logo {
+    margin: 0 20px;
+    width: 3vw;
+}
+
+.navbar {
+    position: absolute;
+    display: flex;
+    right: 20px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li a{
+    font-family: "Cairo Play", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0;
+    font-size: 1.5vw;
+}
+
+.menu li a:hover{
+    border-bottom: 3px solid cadetblue;
+}
+
+.menu li a.active{
+    border-bottom: 3px solid cadetblue;
+}
+
+.dropdown{
+	display: none;
+	color: white;
+	font-size: 14pt;	
+    padding-right: 2vw;				
+}
+
+.background {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+    background-image: url('../Asset/Background-1.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.Car-Container{
+    background-image: linear-gradient(#0C0755,transparent,#0C0755);
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 3vw;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Car-Container #Title{
+    text-align: center;
+    width: 100%;
+    color: white;
+    font-size: 7vw;
+}
+
+.image{
+    display: flex;
+    background-color: azure;
+    width: 15vw;
+    height: 15vw;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.image a{
+    text-decoration: none;
+}
+
+.car-slider{
+    background-image: url('../Asset/Gallery/Background.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 12vh;
+    height: 100vh;
+    font-family: "Righteous", sans-serif;
+    font-style: normal;
+    z-index: -1000;
+}
+
+#S,#A,#B,#C,#D{
+    font-size: 13vw;
+    font-weight: 100;
+    transition: 0.1s;
+}
+
+#S{color: rgb(235, 212, 1);}
+#A{color: #7F00FE;}
+#B{color: red;}
+#D{color: darkgray;}
+
+.image:hover{
+    background-color: transparent;
+    text-shadow: 4px 4px 3px white;
+}
+
+.image:hover #S,.image:hover #A,.image:hover #B,.image:hover #C,.image:hover #D{
+    font-size: 18vw;
+}
+
+.button{
+    padding: 5vh 0 0 15vw;
+}
+
+#back-button{
+    text-decoration: none;
+    background-color: black;
+    padding: 7px 30px;
+    color: white;
+    border-radius: 10px;
+}
+
+#slider{
+    margin: 5vh auto;
+    width: 70vw;
+    height: max-content;
+    text-align: end;
+}
+ 
+#slider input[type=radio]{
+    display: none;  
+}
+
+#slider label{
+    cursor:pointer;
+    text-decoration: none;
+}
+
+#slideshow{
+    border-radius: 10px;
+    background: #fff;
+    position: relative;
+    box-shadow: 0 4px 4px #343434;
+}
+
+#overflow{
+    width: 100%;
+    overflow: hidden;
+}
+
+#car1:checked ~ #slideshow .content{
+    margin-left: 0;
+}
+
+#car2:checked ~ #slideshow .content {
+    margin-left: -100%;
+}
+
+#car3:checked ~ #slideshow .content {
+    margin-left: -200%;
+}
+
+#car4:checked ~ #slideshow .content {
+    margin-left: -300%;
+}
+
+#slideshow .content {
+    transition: margin-left 800ms cubic-bezier(0.770, 0.000, 0.175, 1.000);
+    width: 400%;
+    line-height: 20px;
+    height: 60vh;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+#slideshow .slide {
+    width: 25%;
+    float:left;
+    display: flex;
+    justify-content: center;
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 30px;
+}
+
+/* S Class */
+    #slideshow .car_1s {
+        background-image: url('../Asset/Gallery/S-Class-Car/Aspark-Owl.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_2s {
+        background-image: url('../Asset/Gallery/S-Class-Car/Asphalt-9-Spania-GTA-2025-GTA-Spano.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_3s {
+        background-image: url('../Asset/Gallery/S-Class-Car/Bugatti-Centodieci.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_4s {
+        background-image: url('../Asset/Gallery/S-Class-Car/McLaren-Speedtail.png');
+        background-position: center center;
+        background-size: contain;
+    }
+
+/* A class */
+    #slideshow .car_1a {
+        background-image: url('../Asset/Gallery/A-Class-Car/Aston-Martin-Victor.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_2a {
+        background-image: url('../Asset/Gallery/A-Class-Car/Chevrolet-Corvette-ZR1.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_3a {
+        background-image: url('../Asset/Gallery/A-Class-Car/Lamborghini-Countach-LPI-800-4.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_4a {
+        background-image: url('../Asset/Gallery/A-Class-Car/Nio-EP9.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    
+/* B class */
+    #slideshow .car_1b {
+        background-image: url('../Asset/Gallery/B-Class-Car/Apollo-IE.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_2b {
+        background-image: url('../Asset/Gallery/B-Class-Car/Arash-AF8-Falcon-Edition.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_3b {
+        background-image: url('../Asset/Gallery/B-Class-Car/Asphalt-9-Lamborghini-Revuelto.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_4b {
+        background-image: url('../Asset/Gallery/B-Class-Car/Pagani-Huayra-R.png');
+        background-position: center center;
+        background-size: contain;
+    }
+
+/* C class */
+    #slideshow .car_1c {
+        background-image: url('../Asset/Gallery/C-Class-Car/Asphalt-9-Ares-S1.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_2c {
+        background-image: url('../Asset/Gallery/C-Class-Car/Asphalt-9-Donkervoort-D8-GTO-Individual-Series.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_3c {
+        background-image: url('../Asset/Gallery/C-Class-Car/Ferrari-Monza-SP1.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_4c {
+        background-image: url('../Asset/Gallery/C-Class-Car/Saleen-S1.png');
+        background-position: center center;
+        background-size: contain;
+    }
+
+/* D class */
+    #slideshow .car_1d {
+        background-image: url('../Asset/Gallery/D-Class-Car/BMW-i8-Roadster.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_2d {
+        background-image: url('../Asset/Gallery/D-Class-Car/glickenhaus-004c.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_3d {
+        background-image: url('../Asset/Gallery/D-Class-Car/Peugeot-SR1.png');
+        background-position: center center;
+        background-size: contain;
+    }
+    #slideshow .car_4d {
+        background-image: url('../Asset/Gallery/D-Class-Car/Renault-TreZor.png');
+        background-position: center center;
+        background-size: contain;
+    }
+
+#controls {
+    margin: -45vh 0 0 0;
+    width: 100%;
+    height: 10vh;
+    z-index: 4;
+    position: relative;
+}
+
+#controls label{
+    transition: opacity 0.2s ease-out;
+    width: 53px;
+    height: 103px;
+    opacity: .4;
+}
+
+#controls label:hover {
+    opacity: 1;
+}
+
+#car1:checked ~ #controls label:nth-child(2),
+#car2:checked ~ #controls label:nth-child(3),
+#car3:checked ~ #controls label:nth-child(4),
+#car4:checked ~ #controls label:nth-child(1) {
+    background-image: url('../Asset/Gallery/Right.png');
+    float:right;
+    margin: 0 -15% 0 0;
+    display: block;
+    /* background-color: #fff; */
+}
+
+#car1:checked ~ #controls label:nth-last-child(1),
+#car2:checked ~ #controls label:nth-last-child(4),
+#car3:checked ~ #controls label:nth-last-child(3),
+#car4:checked ~ #controls label:nth-last-child(2) {
+    background-image: url('../Asset/Gallery/Left.png');
+    float:left;
+    margin: 0 0 0 -15%;
+    display: block;
+}
+
+/* Footer */
+
+.footer{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Cairo Play", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0;
+    background-color: rgb(20, 20, 15, 0.9);
+}
+
+#footer-title{
+    font-size: 60px;
+    color: white;
+    margin: 20px 0;
+}
+
+.footer-menu{
+    display: flex;
+    list-style: none;
+    column-gap: 20px;
+}
+
+.footer-menu li a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.footer-menu li a.active{
+    text-decoration-line: underline;
+}
+
+.sosialmedia-icon{
+    padding: 20px;
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+}
+
+.sosialmedia-icon img{
+    width: 50px;
+    height: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    .body{
+        padding: 0;
+    }   
+
+    #logo {
+        width: 6vw;
+    }
+    
+    .header{
+        align-items: center;
+        height: 12vh;
+        margin: 0;
+        background-color: none;
+        padding: 30px 0; 
+        transition: 0.5s ease-out;
+        border-bottom: 1px solid white;
+    }
+
+    .menu{
+        display: flex;
+        flex-flow: column;
+        position: fixed;
+        justify-content: center;
+        align-items: center;
+        width: 101vw;
+        top: 12vh;
+        height: 88vh;
+        margin: 0;
+        background-color: rgb(20, 20, 15, 0.9);
+        right: -1000px;
+        transition: 0.5s ease-out;
+        padding-bottom: 12vh;
+        /* z-index: 20; */
+    }
+    
+    .menu.active{
+        right: 0px;
+    }
+
+    .menu.active li a{
+        margin: 1vh 1vw;
+        display: inline-block;
+        font-size: 3vh;
+    }
+
+    .menu.active li a:hover{
+        border-bottom: 3px solid cadetblue;
+    }
+    
+    .menu.active li a.active{
+        border-bottom: 3px solid cadetblue;
+    }
+
+    .dropdown{
+        display: block;
+        color: white;
+        font-size: 25pt;	
+    }
+
+    .Car-Container{
+        display: flex;
+        grid-template-columns: auto auto;
+        row-gap: 10px;
+        height: 100vh;
+        row-gap: 20px;
+        width: 100vw;
+        padding-top: 12vh;
+    }
+
+
+    .image{
+        display: flex;
+        width: 20vw;
+        height: 20vw;
+    }
+
+    #slideshow {
+        margin: 30px 0;
+    }
+
+    #slideshow .slide {
+        padding: 30px 0;
+        height: 100%;
+    }
+
+    #slides .content{
+        height: 40vh;
+    }
+
+    #controls {
+        margin: -50vh 0 0 0;
+        width: 100%;
+        height: 10vh;
+        z-index: 4;
+        position: relative;
+    }
+
+    .footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-bottom{
+        display: flex;
+        flex-flow: row;
+        align-items: center;
+        margin-bottom: 20px;
+        column-gap: 30px;
+    }
+
+    .footer-menu li a{
+        color: aliceblue;
+        text-decoration: none;
+        font-size: 15px;
+        align-items: center;
+    }
+
+    .sosialmedia-icon{
+        display: flex;
+        margin: 0;
+        align-content: center;
+        justify-content: center;
+        height: max-content;
+        column-gap: 30px;
+    }
+
+    .sosialmedia-icon a{
+        height: 20px;
+    }
+
+    .sosialmedia-icon img{
+        width: 20px;
+        height: 20px;
+    }
+}
